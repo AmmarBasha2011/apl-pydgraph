@@ -1,0 +1,20 @@
+{
+  "name": "pydgraph",
+  "package": "pydgraph",
+  "version": "1.0.0",
+  "title": "مكتبة pydgraph للغة APL",
+  "description": "مكتبة pydgraph للغة APL. كلمات عربية للغة APL تلف حزمة pydgraph.",
+  "entry": "pydgraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydgraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydgraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydgraph"
+}
