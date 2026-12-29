@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة pydgraph للغة APL
 
 مكتبة pydgraph للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydgraph`.
